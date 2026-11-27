@@ -1,0 +1,19 @@
+# C 版编译产物
+/carrot-defense
+*.exe
+*.o
+*.obj
+*.dll
+*.a
+*.so
+*.dylib
+
+# 游戏本地存档
+carrot_save.txt
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
